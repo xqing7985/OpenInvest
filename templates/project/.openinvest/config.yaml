@@ -1,0 +1,16 @@
+# 项目配置。复制本模板后修改 name 与 title，其余可留默认。
+# 字段说明见 schemas/config.md。
+
+project:
+  name: <项目 slug，小写连字符>
+  title: <一句话描述这个项目>
+  created: <YYYY-MM-DD>
+
+defaults:
+  timezone: Asia/Shanghai
+
+# 全局记忆位置，相对项目根目录。
+# 项目在 projects/<name>/ 时用 ../../memory；
+# 项目在别处时改成绝对路径。
+memory:
+  global: ../../memory

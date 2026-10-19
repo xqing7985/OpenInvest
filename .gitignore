@@ -1,0 +1,34 @@
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# Python（将来 adapters/ 若引入脚本）
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node（当前无，防止误提交）
+node_modules/
+
+# 本地环境
+.env
+.env.*
+!.env.example
+
+# Skill 安装落点：由 npx skills add 生成，纳入版本管理会产生两份不同步的文件
+.claude/skills/
+.agents/skills/
+.workbuddy/skills/
+
+# 本地源安装的 lock 记的是相对路径，换目录即失效，不提交
+skills-lock.json
+
+# 本地 AI 工具工作目录（含会话记忆，不发布）
+.workbuddy/
